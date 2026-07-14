@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Manager</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>MEMORY<br>MANAGER</h1>
+    </header>
+
+    <main>
+      <div class="stat-card">
+        <div class="stat-label">TABS UNLOADED</div>
+        <div class="stat-value" id="discarded-count">0</div>
+      </div>
+
+      <div class="settings">
+        <label for="auto-toggle" class="control">
+          <span>AUTO-OPTIMIZE [5M]</span>
+          <input type="checkbox" id="auto-toggle" checked>
+        </label>
+      </div>
+      
+      <button id="manual-optimize" class="brutal-btn">OPTIMIZE NOW</button>
+
+      <div class="shortcuts">
+        <h2>SHORTCUTS</h2>
+        <ul>
+          <li><strong>CTRL+SHIFT+1</strong> UNLOAD INACTIVE</li>
+          <li><strong>CTRL+SHIFT+2</strong> TOGGLE AUTO</li>
+          <li><strong>CTRL+SHIFT+3</strong> PIN CURRENT</li>
+        </ul>
+      </div>
+    </main>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

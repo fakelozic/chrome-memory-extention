@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Memory Manager",
+  "version": "1.0",
+  "description": "Aggressively optimize browser RAM utilization by unloading inactive tabs and managing them via custom shortcuts.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "RAM Optimizer"
+  },
+  "commands": {
+    "discard_all_inactive": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+1",
+        "mac": "Command+Shift+1"
+      },
+      "description": "Aggressively unload all inactive tabs"
+    },
+    "toggle_auto_discard": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+2",
+        "mac": "Command+Shift+2"
+      },
+      "description": "Toggle automatic RAM optimization"
+    },
+    "pin_current": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+3",
+        "mac": "Command+Shift+3"
+      },
+      "description": "Toggle pin for the current tab to protect it"
+    }
+  }
+}
